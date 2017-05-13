@@ -1,4 +1,4 @@
-Welcome to the Doors wiki!
+Doors is written to work with spigot/bukkit version 1.11.2.
 
 This is my first plugin. It will open all wooden and iron doors within a doorway threshold for the first player that enters the threshold. When the last player leaves the threshold, this plugin will shut all doors that are within the threshold. To install, place Doors.jar in your plugin subdirectory and restart your server. There is no setup required.
 
