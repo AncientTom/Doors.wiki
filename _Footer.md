@@ -12,7 +12,7 @@ After you place your door(s), create a threshold;
 2. Use //pos1 to mark this corner of the threshold.
 3. Move to the block that will be the opposite corner of your threshold.
    Use //pos2 to mark the opposite corner of the threshold.
-4. Use the command, "/rg create &ltnameofdoor&gt".
+4. Use the command, /rg create [nameofdoor].
 
 note: Do not use the Wooden Axe to mark a region. This will mark it as a region underneath your feet and any doors.
 
