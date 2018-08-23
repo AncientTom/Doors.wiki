@@ -1,1 +1,1 @@
-<img src="http://mc-hasts.com/images/AncientTomHeader760x90.png">
+<img src="http://mc-hosts.com/images/AncientTomHeader760x90.png" alt="Just takin' a Snooze.">
